@@ -29,4 +29,5 @@ _源码版本维护：_
 - **type(scope) : subject**
 
 # 提交参考
-* feat db daywork
+* feat Task #1: database daywork
+* fix bug #3: FBUserActive 
