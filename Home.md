@@ -9,7 +9,7 @@ https://github.com/GotoEastNetOrg/pub.wiki.git
 ### Git Commit Readme 
 [Git Commit Readme 【English】](https://github.com/GotoEastNetOrg/pub/wiki/Git-Commit-Readme)
 
-### 注意事项
-* 每天上班前，必须先同步获取； 
-* 下班前签入编译无问题的代码，编译或运行可能出错的，先暂存工作区；
-* 签入有冲突的，必须和冲突的原作者确认再合并提交
+### GIT注意事项，开发签入签出相关
+* 每天上班前，必须先pull同步获取； 
+* 每天下班前，签入编译无问题的代码，编译或运行可能出错的，先暂存工作区；每天至少push一次!
+* 签入有冲突的，必须和冲突的原作者确认再合并提交；
